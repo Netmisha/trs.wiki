@@ -18,6 +18,7 @@ The name of tests to be executed. Can be NULL in which case all tests from the r
 **Tag [**_in, optional, zero-terminated_**]**
 
 The tag of tests to be executed. Can be NULL in which case all tests from the root directory will be executed.
+
 **ThreadsAmount  [**_in_, optional**]**
 
 Positive integer indicating the amount of tests which will be executed concurrently. By default is assigned to 10.

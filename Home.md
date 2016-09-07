@@ -4,7 +4,7 @@
 	  _In_z_         char*             Path,
 	  _In_opt_z_     char*             Name,
 	  _In_opt_z_     char*             Tag,
-	  _In_           unsigned          ThreadsAmount     =       10,
+	  _In_opt_       unsigned          ThreadsAmount     =       10,
 	  _In_opt_       ReportManager*	   Reporter          =       NULL);
 ### Parameters
 **Path [**_in, zero-terminated_**]**

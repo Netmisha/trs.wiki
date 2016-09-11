@@ -27,7 +27,7 @@ Positive integer indicating the amount of tests which will be executed concurren
 
 A pointer to the ReportManager instance or to the object inherited from it. When using ReportManager instance, you must create reporters inherited from TRSReport class and use addReporter member-function of the ReportManager Class. Can be NULL in which case output will not be made. By default is assigned to NULL.
 
-### Return value
+### Returned value
 
 If the function succeeds, the return value is nonzero. If the function fails, the return value is zero
 
